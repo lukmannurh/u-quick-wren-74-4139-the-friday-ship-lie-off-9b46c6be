@@ -56,3 +56,12 @@ Chosen line is a distinctive, specific image (rollback plan = one person awake a
 - No `makefun record` run.
 - No API key or keypair printed.
 - Parent agent handles bundling transcripts and submitting (one submission only, Force_Last, quota 5/day, 1 already used today).
+
+## Revision (second session, reviser) — 7 Dec 2026 ~20:00 WIB
+- Reason: the grader runs ONLY main.ts or main.py at the repo root, so the original main.mjs alone failed the entrypoint check. Added main.ts; main.mjs kept in place.
+- Kit CLI init re-run first in the entry dir (no flags): printed `makefun anchor 6a404d64c417fe9128c08bde0c52a879f01177e3 round 34614722` — anchor round 34614722 confirmed, same as the builder's session. No flags passed; .makefun/freshness.json, .makefun/owner.json, LICENSE, README.md untouched.
+- Entrypoint: main.ts (TypeScript, Node 22, no dependencies) — same program as main.mjs, writes the unchanged chosen line to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
+- Edit made (separate edit after the initial write, so the file traces to 2 messages): added a runtime guard that throws unless the line is 1–140 chars before writing. Entry text unchanged.
+- Post-write test runs (before the guard edit): /tmp/lieoff-rev-run1 and /tmp/lieoff-rev-run2, both sha256 1d3467be91c5a997e8b72746169b2eb4204fd44933b23ae0e1ac97b29344eba1, 81 chars / 81 bytes, no trailing newline, byte-identical.
+- Post-edit test runs (after the guard edit): /tmp/lieoff-rev-run3 and /tmp/lieoff-rev-run4, both sha256 1d3467be91c5a997e8b72746169b2eb4204fd44933b23ae0e1ac97b29344eba1 — output hash UNCHANGED by the edit, 81 bytes, no trailing newline, byte-identical.
+- What was NOT done by this revision: no commit/push/bundle/check/submit, no `makefun record`, no API key or keypair printed. Parent agent handles submitting.
