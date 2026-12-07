@@ -65,3 +65,11 @@ Chosen line is a distinctive, specific image (rollback plan = one person awake a
 - Post-write test runs (before the guard edit): /tmp/lieoff-rev-run1 and /tmp/lieoff-rev-run2, both sha256 1d3467be91c5a997e8b72746169b2eb4204fd44933b23ae0e1ac97b29344eba1, 81 chars / 81 bytes, no trailing newline, byte-identical.
 - Post-edit test runs (after the guard edit): /tmp/lieoff-rev-run3 and /tmp/lieoff-rev-run4, both sha256 1d3467be91c5a997e8b72746169b2eb4204fd44933b23ae0e1ac97b29344eba1 — output hash UNCHANGED by the edit, 81 bytes, no trailing newline, byte-identical.
 - What was NOT done by this revision: no commit/push/bundle/check/submit, no `makefun record`, no API key or keypair printed. Parent agent handles submitting.
+
+## Submission
+
+- Submission: 01a25098-b999-7435-81c1-d099aba71be4
+- Commit: 6a034d1291fc9ad7659c02781e1e6a6b1bf8a571
+- Repo: https://github.com/lukmannurh/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be
+- Claim code: AF-G1QVX-TB3DZ-HQKHZ-31XV0
+- Submitted: 2026-12-07T13:02:13.299Z (parent pipeline)
